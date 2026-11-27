@@ -5,5 +5,5 @@
 [submodule "dataeuropa"]
 	path = dataeuropa
 	url = https://github.com/randsley/dataeuropa
-	branch = v0.1.0
+	branch = v0.1.1
 	subdir = r
